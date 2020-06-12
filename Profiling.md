@@ -45,3 +45,12 @@ pprof --pdf /usr/bin/python /tmp/short_run.prof > short_run.pdf
 Note: the reason to use a general-purpose tool such as gperftools is to see the
 effect of external libraries that Python is using. These will not be visible
 from the interpreter perspective.
+
+
+## Current result
+
+To generate the call graph we fix the simulation time to 1.0 and start with the
+state when the internal matrix is already computed. The result with cProfile
+below:
+
+![Call graph](images/call_graph.png)

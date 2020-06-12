@@ -1,7 +1,7 @@
 ## Python multithreading
 
-Python employs multi-threading and some of the libraries it employs for
-numerical algebra do additional threading for matrix and vector operations. I
+Python employs multi-threading. Additionally some external libraries e.g.
+numerical algebra have threading support for matrix and vector operations. I
 have still not completely understood how this affects the performance.
 
 | Python distro | Version | Architecture | Libraries |
