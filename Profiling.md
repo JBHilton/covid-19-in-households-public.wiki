@@ -1,6 +1,6 @@
 Trying to understand computational bottlenecks of the current implementation.
 
-I am experimenting with two type profilers:
+We are experimenting with two profilers:
 
  * [cProfile](https://docs.python.org/3/library/profile.html) a deterministic
    profiler internal to Python. Large overhead but very accurate as all calls
