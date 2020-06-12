@@ -1,4 +1,4 @@
-## Python multithreading
+## Python multi-threading
 
 Python employs multi-threading. Additionally some external libraries e.g.
 numerical algebra have threading support for matrix and vector operations. I
@@ -10,12 +10,12 @@ have still not completely understood how this affects the performance.
 | Anaconda | 2020.02 | `x86_64` | MKL |
 | Anaconda | 2020.02 | `ppc64le` | OpenBLAS |
 
-## Multi-scoket runs
+## Multi-socket runs
 
 On computers with multiple sockets the default behaviour is to distribute the
-threads evenly across sockets. This appears to have a deterimental effect to
-the speed of the program. To force a single socket run in LSF add
-`distripute=pack` to your resource string e.g.:
+threads evenly across sockets. This appears to have a detrimental effect to the
+speed of the program. To force a single socket run in LSF add `distripute=pack`
+to your resource string e.g.:
 
 ```
 #BSUB -n 1
