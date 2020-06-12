@@ -4,10 +4,11 @@ Python employs multi-threading and some of the libraries it employs for
 numerical algebra do additional threading for matrix and vector operations. I
 have still not completely understood how this affects the performance.
 
-Python distro | Version | Architecture | Libraries |
-Arch Linux OS | latest | `x86_64` | cblas, lapack |
-Anaconda | 2020.02 | `x86_64` | MKL |
-Anaconda | 2020.02 | `ppc64le` | OpenBLAS |
+| Python distro | Version | Architecture | Libraries |
+|---------------| ------- |--------------|-----------|
+| Arch Linux OS | latest | `x86_64` | cblas, lapack |
+| Anaconda | 2020.02 | `x86_64` | MKL |
+| Anaconda | 2020.02 | `ppc64le` | OpenBLAS |
 
 ## Multi-scoket runs
 
